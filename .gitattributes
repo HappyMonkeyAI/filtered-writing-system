@@ -1,0 +1,18 @@
+# Normalize on commit and check out LF, so a public clone is byte-identical regardless of
+# the contributor's core.autocrlf. Without this a Windows-authored repo diffs against every
+# Linux clone on the first edit.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.sqlite binary
+
+*.ts   text eol=lf
+*.js   text eol=lf
+*.json text eol=lf
+*.md   text eol=lf
+*.sh   text eol=lf
+*.bat  text eol=crlf
+*.ps1  text eol=crlf

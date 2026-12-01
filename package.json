@@ -1,0 +1,21 @@
+{
+  "name": "fiction-writing-system",
+  "version": "0.1.0",
+  "description": "A method for running a long-form fiction serial with an AI coding agent: series contract, corpus contract, enrichment traces, plot-device ledger, project memory.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=23.6" },
+  "scripts": {
+    "test": "node --test --experimental-strip-types \"src/**/*.test.ts\"",
+    "check": "node scripts/leak-check.ts",
+    "verify": "npm run test && npm run check"
+  },
+  "keywords": [
+    "creative-writing",
+    "serial-fiction",
+    "worldbuilding",
+    "story-continuity",
+    "ai-assisted-writing",
+    "agent-workflow"
+  ]
+}

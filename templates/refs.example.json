@@ -1,0 +1,35 @@
+[
+  {
+    "id": "src-a:0001",
+    "title": "The Long Quiet",
+    "author": "m_halloway",
+    "url": "https://example.org/a/0001",
+    "summary": "Six years after the closures, a maintenance engineer walks the reservoir belt because the gauges still need reading and no one is left to file them.",
+    "excerpt": "She counted the days on the mask the way her mother had counted biscuits, and the number meant the same thing: not how much was left, but how long before the counting stopped.",
+    "trope": "counted-scarcity",
+    "lesson": "a promise is only honest if someone is keeping the number",
+    "_note": "SYNTHETIC EXAMPLE ONLY. Every field here is invented for documentation. Real cards must never be committed - see docs/08-source-access.md."
+  },
+  {
+    "id": "src-b:0044",
+    "title": "Hollow Season",
+    "author": "V. Ashcombe",
+    "url": "https://example.org/b/0044",
+    "summary": "A settlement survives a blight by trusting its birds, and the story begins the morning they are silent.",
+    "excerpt": "The finches went first, then the gulls off the salt, and the valley had no instrument left but animals it had never thought to thank.",
+    "trope": "biological-sensor",
+    "lesson": "when the reliable instrument is a living thing, its failure is the plot",
+    "_note": "Synthetic."
+  },
+  {
+    "id": "src-a:0312",
+    "title": "The Intake",
+    "author": "qpidderin",
+    "url": "https://example.org/a/0312",
+    "summary": "New arrivals at a dam community are processed kindly, thoroughly, and in an order set by records nobody will show them.",
+    "excerpt": "No one raised their voice. That was the part they never told you about beforehand - how gentle the paperwork was.",
+    "trope": "administrative-coercion",
+    "lesson": "competence is more frightening than cruelty",
+    "_note": "Synthetic."
+  }
+]

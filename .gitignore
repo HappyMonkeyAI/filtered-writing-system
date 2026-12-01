@@ -1,0 +1,28 @@
+# Reference card sets are discovery artifacts containing third-party identities and
+# writing. They must never be committed. See docs/08-source-access.md
+# Anchored on the real output filename shape (`refs-maya.json`, `refs-ep5-rr.json`) so the
+# documented example and the schema are NOT swallowed by a wildcard.
+refs-*.json
+refs.json
+!**/refs.example.json
+cards/
+temp/
+fetch-cache/
+
+# Local agent state and indices
+.agent/
+.spine/
+*.sqlite
+
+# Environment
+.env
+.env.local
+
+# Tooling
+node_modules/
+dist/
+__pycache__/
+*.pyc
+scripts/leak-check.ts
+.ijfw/.layout-version
+PUBLISHING.md

@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/fiction-system/refs.schema.json",
+  "title": "Reference card set",
+  "description": "Output contract for the discovery pipeline. These are discovery artifacts, not content: never commit a real card set to a repository. See docs/08-source-access.md.",
+  "type": "array",
+  "items": { "$ref": "#/$defs/card" },
+  "$defs": {
+    "card": {
+      "type": "object",
+      "required": ["id", "title", "url"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Namespaced work id, '<source-prefix>:<native-id>'. Numeric ids collide across sources, so the prefix is mandatory for anything that is not the default source.",
+          "pattern": "^[a-z0-9_-]+:.+$"
+        },
+        "title": { "type": "string", "minLength": 1 },
+        "author": {
+          "type": "string",
+          "description": "The author's public handle exactly as the source presents it. May be empty when the source does not expose one. Personal data - see the retention note below."
+        },
+        "url": { "type": "string", "format": "uri" },
+        "summary": {
+          "type": "string",
+          "description": "The work's own blurb, verbatim. Third-party writing."
+        },
+        "excerpt": {
+          "type": "string",
+          "description": "A short representative passage. Third-party writing, kept for tone signal only, and the field that actually carries the signal - model-written labels below are circular."
+        },
+        "trope": {
+          "type": "string",
+          "description": "MODEL-GENERATED LABEL. Echoes the theme string passed to the summarizer prompt; not usable as evidence. Prefer title/summary/excerpt for analysis."
+        },
+        "lesson": {
+          "type": "string",
+          "description": "MODEL-GENERATED LABEL. Same circularity caveat as trope."
+        },
+        "words": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Length estimate. Not comparable across sources; page-count-derived values drift."
+        },
+        "source": {
+          "type": "string",
+          "description": "Source key this card was produced from. Must match the id prefix."
+        }
+      }
+    }
+  },
+  "x-retention": {
+    "commit": false,
+    "lifetime": "working directory only",
+    "rationale": "Cards contain third-party identities, links and writing. Committing them makes the project unpublishable, and because they then live in git history, deleting the file later is insufficient - a fresh history is required."
+  }
+}
